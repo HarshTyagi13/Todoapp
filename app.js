@@ -2,7 +2,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const todoInput = document.getElementById("todo-input");
   const todoList = document.getElementById("todo-list");
-  const addButton = document.getElementById("add-todo"); // ✅ fixed
+  const addButton = document.getElementById("add-todo");
 
   addButton.addEventListener("click", addTodo);
   todoInput.addEventListener("keypress", (e) => {
